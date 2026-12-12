@@ -27,20 +27,26 @@
     <p>Stream Catcher는 사용자가 허용한 사이트에서 영상과 음원을 감지하기 위해 페이지 및 미디어 주소, 제목, 형식과 크기 등 미디어 정보, 영상 썸네일, 필요한 요청과 응답 헤더를 처리할 수 있습니다. 사용자가 다운로드를 선택하면 같은 PC의 Windows 앱에 선택한 미디어의 전송에 필요한 정보와 저장 설정을 전달합니다.</p>
     <h2>저장과 삭제</h2>
     <p>탭별 감지 정보는 Chrome의 세션 저장소에, 확장 설정과 사이트 목록은 브라우저에 저장됩니다. Windows 앱은 다운로드 설정과 기록을 현재 사용자의 PC에 저장합니다. 복구에 필요한 미디어 요청 정보는 Windows 사용자 계정으로 암호화하며, 작업이 완료되면 해당 복구 정보를 삭제합니다. 다운로드 기록은 Windows 앱에서 삭제하거나 보관 기간을 설정할 수 있습니다. 사이트 권한은 확장 설정 또는 Chrome 설정에서 철회할 수 있습니다.</p>
+    <h2>무료 이용 한도와 이용권</h2>
+    <p>Windows 앱은 무료 다운로드의 차감 여부와 다음 이용 가능 시각을 PC에 저장합니다. 이용권을 등록하면 발급받은 코드와 무작위 설치 ID를 PC에서 확인하고 저장합니다. Chrome 확장에는 이용권 종류, 만료 시각 및 다음 무료 이용 가능 시각만 표시합니다.</p>
+    <p>PayPal 구매가 제공되는 Windows 앱에서 구매를 시작하면, 이용권을 해당 설치에 발급하기 위해 설치 ID와 선택한 상품을 Supabase 결제 서버로 전송합니다. 결제 서버는 주문·결제 식별자, 상품 및 결제 확인 시각을 저장합니다. 결제와 로그인은 PayPal에서 진행하며, 서버는 구매 가능 지역을 확인하기 위해 PayPal이 반환한 구매자 국가 코드를 확인합니다. Windows 앱과 Chrome 확장은 결제 카드번호나 PayPal 로그인 정보를 받지 않습니다.</p>
     <h2>외부 통신과 제한적 사용</h2>
     <p>미디어 전송 시 해당 미디어 공급 서버에 요청을 보냅니다. 선택적 FFmpeg 설치 시 Windows 설치 프로그램은 도구 배포처와 통신합니다. 개발자 서버에 다운로드 기록을 보내거나 광고나 분석에 이용하는 기능은 없습니다. Google API로 받은 정보는 Chrome 웹 스토어 사용자 데이터 정책의 제한적 사용 요건에 따라 처리합니다.</p>
     <h2>문의</h2>
-    <p>개인정보 문의는 <a href="mailto:meivelyofficial@gmail.com">meivelyofficial@gmail.com</a>으로 보내주세요.</p>
+    <p>게시자와 문의처는 스토어 제출 전에 실제 정보로 채웁니다.</p>
   </section>
   <section id="en" class="english" lang="en" aria-label="English privacy policy">
     <h2>Data processed and purpose</h2>
     <p>Stream Catcher can process page and media URLs, titles, media details such as format and size, thumbnails, and relevant request or response headers to identify media on sites you have allowed. When you choose to download, the extension sends the information and save options needed for the selected media to the Windows app on the same PC.</p>
     <h2>Storage and deletion</h2>
     <p>Detected tab media is kept in Chrome session storage. Extension preferences and site lists are stored in the browser. The Windows app keeps download settings and history on your PC. Media request data used for recovery is encrypted using your Windows account and cleared when a job completes. You can delete download history or set its retention period in the Windows app. You can revoke site permissions in the extension or Chrome settings.</p>
+    <h2>Free download limit and access codes</h2>
+    <p>The Windows app stores free-download usage and the next available time on your PC. If you activate a code, the app verifies and stores the issued code and a randomly generated installation ID locally. The extension receives the access plan and its expiry or cooldown times.</p>
+    <p>When you start a purchase in a Windows app that offers PayPal checkout, it sends the installation ID and selected plan to the Supabase checkout server to issue the license for that installation. The checkout server stores order and payment identifiers, the plan, and the payment confirmation time. PayPal handles payment and sign-in. The checkout server checks the buyer country code returned by PayPal to determine where purchases are available. The Windows app and Chrome extension do not receive payment card numbers or PayPal login credentials.</p>
     <h2>External connections and Limited Use</h2>
     <p>Downloads connect to the relevant media server. The optional FFmpeg installer connects to its software distributor. Stream Catcher does not send download history to developer servers or use it for advertising or analytics. Stream Catcher's use of information received from Google APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
     <h2>Contact</h2>
-    <p>For privacy inquiries, email <a href="mailto:meivelyofficial@gmail.com">meivelyofficial@gmail.com</a>.</p>
+    <p>The publisher name and contact details will be added before submission.</p>
   </section>
 </main>
 </html>
